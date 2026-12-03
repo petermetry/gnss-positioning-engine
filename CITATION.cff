@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "GNSS positioning from scratch: from metres to millimetres"
+abstract: "RINEX parsing, broadcast orbits, SPP, Kalman filter, DGNSS and RTK with LAMBDA ambiguity resolution, in Python."
+authors:
+  - family-names: Metry
+    given-names: Peter
+repository-code: "https://github.com/petermetry/gnss-positioning-engine"
+url: "https://petermetry.github.io"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-03
+keywords:
+  - GNSS
+  - RTK
+  - LAMBDA
+  - Kalman filter
+  - RINEX
